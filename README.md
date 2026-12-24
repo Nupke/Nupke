@@ -6,7 +6,7 @@
 
 ## About me
 
-I’m Andrey, a software engineer based in Brno. I build **developer tools for the web and desktop**. When I run several AI coding agents in parallel, I want to see which one needs my input without checking every terminal.
+I’m Andrey, a software engineer based in Almaty, Kazakhstan. I build **developer tools for the web and desktop**. When I run several AI coding agents in parallel, I want to see which one needs my input without checking every terminal.
 
 I built a shared canvas where I can launch agents, watch their terminals and send a reply to the right session. If the background service restarts, I can pick up where I left off.
 
