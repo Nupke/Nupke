@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="285" height="262" viewBox="0 0 285 262" role="img"><title>Go task API</title>
+<defs>
+  <pattern id="stip" width="2.6" height="2.6" patternUnits="userSpaceOnUse"><rect width="2.6" height="2.6" fill="#201b37"/><circle cx="1.3" cy="1.3" r=".51" fill="#a499fe"/></pattern><pattern id="warm" width="2.4" height="2.4" patternUnits="userSpaceOnUse"><rect width="2.4" height="2.4" fill="#4e291a"/><circle cx="1.2" cy="1.2" r=".51" fill="#ffc69d"/></pattern><pattern id="dim" width="2.8" height="2.8" patternUnits="userSpaceOnUse"><rect width="2.8" height="2.8" fill="#0c0a1b"/><circle cx="1.4" cy="1.4" r=".51" fill="#827dbe"/></pattern>
+  <pattern id="lattice" patternUnits="userSpaceOnUse" width="6.4" height="6.4"><path d="M0 0H6.4 M0 0V6.4" stroke="#948bdf" stroke-width="1" fill="none" /></pattern>
+  <radialGradient id="aura"><stop stop-color="#ffc096" stop-opacity=".83"/><stop offset="1" stop-color="#ff9558" stop-opacity="0"/></radialGradient>
+  <radialGradient id="focus"><stop stop-color="#e4ddff"/><stop offset=".5" stop-color="#786bd2" stop-opacity=".6"/><stop offset="1" stop-color="#43388a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="void"><stop stop-color="#000"/><stop offset="1" stop-color="#0a0616" stop-opacity=".05"/></radialGradient>
+  <style>
+    g{stroke-linejoin:round}
+    .lift{animation:lift 6s ease-in-out infinite}
+    .sink{animation:sink 6s ease-in-out infinite}
+    .pow{animation:pow 4s ease-in-out infinite}
+    .flash{animation:flash 6s ease-in-out infinite;opacity:.15}
+    .slide{animation:slide 8s ease-in-out infinite}
+    .arc{animation:arc 6s cubic-bezier(.45,0,.55,1) infinite}
+    .walk{animation:walk 7s ease-in-out infinite}
+    .flux{animation:flux 6s ease-in-out infinite}
+    @keyframes lift{0%,100%{transform:translateY(3px)}50%{transform:translateY(-9px)}}
+    @keyframes sink{0%,100%{transform:translateY(-2px)}50%{transform:translateY(8px)}}
+    @keyframes pow{0%,100%{opacity:.3}50%{opacity:1}}
+    @keyframes flash{0%,40%,100%{opacity:.04}52%,65%{opacity:.93}}
+    @keyframes slide{0%,10%,100%{transform:translateY(0)}44%,62%{transform:translateY(26px)}}
+    @keyframes arc{0%,100%{transform:rotate(4deg)}45%,60%{transform:rotate(-52deg)}}
+    @keyframes walk{0%,100%{transform:translateX(0)}50%{transform:translateX(-34px)}}
+    @keyframes flux{0%,100%{transform:translateY(-3px)}40%,60%{transform:translateY(12px)}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+    text{font-family:Helvetica,Arial,sans-serif;fill:#fcfcfd}
+    .n{font-family:'SFMono-Regular',Consolas,monospace;font-size:13px}
+    .label{font-size:21px;letter-spacing:-.55px}
+    .short{display:none}
+    @media(max-width:170px){
+      .label{display:none}.short{display:inline;font-size:33px;letter-spacing:-1px}
+      .n{font-size:24px}
+    }
+  </style></defs>
+<rect x="0" y="0" width="285" height="262" stroke="none" stroke-width="0.6" fill="#000" /><text x="30" y="31" class="n">07</text><g transform="translate(142.5 86)" ><g transform="translate(0 1)" ><path d="M-101,-20 101,65" stroke="#948bdf" stroke-width="0.72" fill="none" stroke-dasharray="0.9 2"/><path d="M-101,65 101,-20" stroke="#948bdf" stroke-width="0.72" fill="none" stroke-dasharray="0.9 2"/><path d="M-46,0 0,20.24 0,63.24 -46,43Z" stroke="#c8c0fb" stroke-width="0.7" fill="url(#dim)" /><path d="M46,0 0,20.24 0,63.24 46,43Z" stroke="#c8c0fb" stroke-width="0.7" fill="url(#stip)" /><path d="M-46,0 0,-20.24 46,0 0,20.24Z" stroke="#c8c0fb" stroke-width="0.78" fill="#0e0c20" /><path d="M0,21.24 46,1" stroke="#6e64b1" stroke-width="0.38" fill="none" stroke-dasharray="0.9 2"/><path d="M0,28.41 46,8.17" stroke="#6e64b1" stroke-width="0.38" fill="none" stroke-dasharray="0.9 2"/><path d="M0,35.57 46,15.33" stroke="#6e64b1" stroke-width="0.38" fill="none" stroke-dasharray="0.9 2"/><path d="M0,42.74 46,22.5" stroke="#6e64b1" stroke-width="0.38" fill="none" stroke-dasharray="0.9 2"/><path d="M0,49.91 46,29.67" stroke="#6e64b1" stroke-width="0.38" fill="none" stroke-dasharray="0.9 2"/><path d="M0,57.07 46,36.83" stroke="#6e64b1" stroke-width="0.38" fill="none" stroke-dasharray="0.9 2"/><path d="M-27 8L0 -4 27 8 0 20Z" stroke="#948bdf" stroke-width="0.5" fill="url(#stip)" /><g class="pow" style="animation-delay:0s"><ellipse cx="0" cy="7" rx="27" ry="11" fill="url(#aura)"/></g><path d="M-23,-29 -23,9" stroke="#948bdf" stroke-width="0.72" fill="none" stroke-dasharray="0.9 2"/><path d="M23,-29 23,9" stroke="#948bdf" stroke-width="0.72" fill="none" stroke-dasharray="0.9 2"/><g transform="translate(0 -44)" ><g class="flux" style="animation-delay:0s"><path d="M-23,0 0,10.12 0,32.12 -23,22Z" stroke="#c8c0fb" stroke-width="0.7" fill="url(#warm)" /><path d="M23,0 0,10.12 0,32.12 23,22Z" stroke="#c8c0fb" stroke-width="0.7" fill="#603925" /><path d="M-23,0 0,-10.12 23,0 0,10.12Z" stroke="#c8c0fb" stroke-width="0.78" fill="url(#warm)" /><path d="M0,11.12 23,1" stroke="#ffb68c" stroke-width="0.38" fill="none" stroke-dasharray="0.9 2"/><path d="M0,14.79 23,4.67" stroke="#ffb68c" stroke-width="0.38" fill="none" stroke-dasharray="0.9 2"/><path d="M0,18.45 23,8.33" stroke="#ffb68c" stroke-width="0.38" fill="none" stroke-dasharray="0.9 2"/><path d="M0,22.12 23,12" stroke="#ffb68c" stroke-width="0.38" fill="none" stroke-dasharray="0.9 2"/><path d="M0,25.79 23,15.67" stroke="#ffb68c" stroke-width="0.38" fill="none" stroke-dasharray="0.9 2"/><path d="M0,29.45 23,19.33" stroke="#ffb68c" stroke-width="0.38" fill="none" stroke-dasharray="0.9 2"/></g></g></g></g><text x="30" y="206" class="label">Go task API</text><text x="30" y="220" class="short">Go API</text><g transform="translate(246 200)" ><path d="M-5 5L5 -5M-5-5H5V5" stroke="white" stroke-width="1.45" fill="none" /></g><rect x="0.4" y="0.4" width="284.2" height="261.2" stroke="#302c3d" stroke-width="0.8" fill="none" />
+</svg>
