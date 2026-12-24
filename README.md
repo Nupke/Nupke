@@ -25,7 +25,7 @@ I built a shared canvas where I can launch agents, watch their terminals and sen
 
 ## Selected projects
 
-<p align="center"><a href="https://github.com/Nupke/react-claude-skills"><img width="33.33%" src="./assets/react.svg" alt="React skills for Claude Code"></a><a href="https://github.com/BAITC-Hacks/hack-810705c9-bgk-team"><img width="33.33%" src="./assets/sana.svg" alt="AI-Sana"></a><a href="https://github.com/Nupke/logic-game"><img width="33.33%" src="./assets/game.svg" alt="Logic game"></a><a href="https://github.com/Nupke/Person_tracking_system"><img width="25%" src="./assets/ble.svg" alt="BLE dashboard"></a><a href="https://github.com/Nupke/flutter-bloc-getx-timer"><img width="25%" src="./assets/flutter.svg" alt="Flutter timer"></a><a href="https://github.com/Nupke/test-skill-claude-app"><img width="25%" src="./assets/dashboard.svg" alt="Daily dashboard"></a><a href="https://github.com/Nupke/todo-golang"><img width="25%" src="./assets/api.svg" alt="Go task API"></a></p>
+<p align="center"><a href="https://github.com/Nupke/react-claude-skills"><img width="33.33%" src="./assets/react.svg?v=2" alt="React skills for Claude Code"></a><a href="https://github.com/BAITC-Hacks/hack-810705c9-bgk-team"><img width="33.33%" src="./assets/sana.svg?v=2" alt="AI-Sana"></a><a href="https://github.com/Nupke/logic-game"><img width="33.33%" src="./assets/game.svg?v=2" alt="Logic game"></a><a href="https://github.com/Nupke/Person_tracking_system"><img width="25%" src="./assets/ble.svg?v=2" alt="BLE dashboard"></a><a href="https://github.com/Nupke/flutter-bloc-getx-timer"><img width="25%" src="./assets/flutter.svg?v=2" alt="Flutter timer"></a><a href="https://github.com/Nupke/test-skill-claude-app"><img width="25%" src="./assets/dashboard.svg?v=2" alt="Daily dashboard"></a><a href="https://github.com/Nupke/todo-golang"><img width="25%" src="./assets/api.svg?v=2" alt="Go task API"></a></p>
 
 ### [React skills for Claude Code ↗](https://github.com/Nupke/react-claude-skills)
 
@@ -69,4 +69,4 @@ What looks like a slow network request can be a list discarding cards too soon. 
   <img width="100%" src="./assets/milestones.svg" alt="Joined GitHub in 2019 · 22 React skills · 10 Claude commands · 16 pull requests merged in AI-Sana">
 </picture>
 
-<p align="center"><a href="https://github.com/Nupke?tab=repositories">All repositories ↗</a> &nbsp; · &nbsp; <a href="https://github.com/Nupke/react-claude-skills/issues">Discuss the React plugin ↗</a></p>
+<p align="center"><a href="https://github.com/Nupke?tab=repositories">All repositories ↗</a> · <a href="https://github.com/Nupke/react-claude-skills/issues">Plugin issues ↗</a></p>
