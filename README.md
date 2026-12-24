@@ -25,22 +25,20 @@ I built a shared canvas where I can launch agents, watch their terminals and sen
 
 ## Selected projects
 
-<p align="center"><a href="https://github.com/Nupke/react-claude-skills"><img width="33.33%" src="./assets/react.svg?v=2" alt="React skills for Claude Code"></a><a href="https://github.com/BAITC-Hacks/hack-810705c9-bgk-team"><img width="33.33%" src="./assets/sana.svg?v=2" alt="AI-Sana"></a><a href="https://github.com/Nupke/logic-game"><img width="33.33%" src="./assets/game.svg?v=2" alt="Logic game"></a><a href="https://github.com/Nupke/Person_tracking_system"><img width="25%" src="./assets/ble.svg?v=2" alt="BLE dashboard"></a><a href="https://github.com/Nupke/flutter-bloc-getx-timer"><img width="25%" src="./assets/flutter.svg?v=2" alt="Flutter timer"></a><a href="https://github.com/Nupke/test-skill-claude-app"><img width="25%" src="./assets/dashboard.svg?v=2" alt="Daily dashboard"></a><a href="https://github.com/Nupke/todo-golang"><img width="25%" src="./assets/api.svg?v=2" alt="Go task API"></a></p>
+<a href="https://github.com/Nupke/react-claude-skills"><picture><source media="(max-width: 700px)" srcset="./assets/react-skills-mobile.svg"><img width="100%" src="./assets/react-skills.svg" alt="React Skills for Claude Code"></picture></a>
 
-### [React skills for Claude Code ↗](https://github.com/Nupke/react-claude-skills)
+I built **[React Skills](https://github.com/Nupke/react-claude-skills)** to help Claude Code refactor large React components. Run [`/component-decompose`](https://github.com/Nupke/react-claude-skills/blob/main/commands/component-decompose.md#workflow) on a checkout page that mixes UI, validation and API calls. One agent plans the split. Another extracts components and hooks, then runs the project checks.
 
-A React component can run in a browser, on a server or inside Electron. I built a Claude Code plugin that [identifies the runtime](https://github.com/Nupke/react-claude-skills/blob/main/skills/02-react-runtime-decision/SKILL.md) before it recommends an implementation. Four specialist agents handle architecture, development, testing and review.
+[22 skills](https://github.com/Nupke/react-claude-skills/tree/main/skills) · [10 commands](https://github.com/Nupke/react-claude-skills/tree/main/commands) · [4 agents](https://github.com/Nupke/react-claude-skills/tree/main/agents)
 
-[Browse the skills](https://github.com/Nupke/react-claude-skills/tree/main/skills) &nbsp; · &nbsp; [Explore the commands](https://github.com/Nupke/react-claude-skills/tree/main/commands) &nbsp; · &nbsp; [Suggest a skill](https://github.com/Nupke/react-claude-skills/issues)
+<a href="https://github.com/BAITC-Hacks/hack-810705c9-bgk-team"><picture><source media="(max-width: 700px)" srcset="./assets/ai-sana-mobile.svg"><img width="100%" src="./assets/ai-sana.svg" alt="AI-Sana — Matching student teams with projects"></picture></a>
 
-### [AI-Sana ↗](https://github.com/BAITC-Hacks/hack-810705c9-bgk-team)
+For **[AI-Sana](https://github.com/BAITC-Hacks/hack-810705c9-bgk-team)**, I built a system that recommends business projects to student teams. My [ranking algorithm](https://github.com/BAITC-Hacks/hack-810705c9-bgk-team/blob/main/apps/presentation-layer/src/features/recommendations/model/rank.ts#L26-L50) weighs team fit (70%) and project readiness (30%). Students can see which roles and skills they’re missing before they apply.
 
-Our hackathon team built a prototype that helps businesses turn a rough idea into a project for students. An AI assistant asks follow-up questions, the business confirms the brief, and teams can apply.
-
-I contributed the [readiness score](https://github.com/BAITC-Hacks/hack-810705c9-bgk-team/pull/6), [team recommendations](https://github.com/BAITC-Hacks/hack-810705c9-bgk-team/pull/7) and [chat with file attachments](https://github.com/BAITC-Hacks/hack-810705c9-bgk-team/pull/19) in Next.js. [See my merged pull requests ↗](https://github.com/BAITC-Hacks/hack-810705c9-bgk-team/pulls?q=is%3Apr+author%3ANupke+is%3Amerged)
+[Scoring](https://github.com/BAITC-Hacks/hack-810705c9-bgk-team/pull/6) · [Matching](https://github.com/BAITC-Hacks/hack-810705c9-bgk-team/pull/7) · [Chat with files](https://github.com/BAITC-Hacks/hack-810705c9-bgk-team/pull/19)
 
 <details>
-<summary><strong>Five more projects</strong> · React, Bluetooth, Flutter and Go</summary>
+<summary><strong>Five more projects</strong></summary>
 
 - **[Logic game](https://github.com/Nupke/logic-game)** — A React game that gives you one minute to solve a set of random arithmetic problems.
 - **[BLE dashboard](https://github.com/Nupke/Person_tracking_system)** — A Flask app that [streams Bluetooth signal readings](https://github.com/Nupke/Person_tracking_system/blob/master/app/detection.py) from three MQTT scanners to a browser over Socket.IO.
