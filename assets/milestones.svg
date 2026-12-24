@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 168" width="840" height="168">
+<title>GitHub milestones</title>
+<defs>
+  <style>.wave{animation:drift 16s linear infinite}@keyframes drift{to{transform:translateX(-280px)}}@media(prefers-reduced-motion:reduce){.wave{animation:none}}</style>
+  <pattern id="graph" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M14 .35H.35V14" stroke="#a898fa" stroke-opacity=".23" stroke-width=".7" fill="none"/></pattern>
+</defs>
+<rect width="840" height="168" fill="#030306"/>
+<g font-family="Helvetica,Arial,sans-serif" text-anchor="middle"><g transform="translate(105 0)">
+    <text y="52" fill="#faf9ff" font-size="37" letter-spacing="-1.4">2019</text>
+    <text y="78" fill="#d0c9ef" font-size="15">Joined GitHub</text>
+  </g>
+<g transform="translate(315 0)">
+    <text y="52" fill="#faf9ff" font-size="37" letter-spacing="-1.4">22</text>
+    <text y="78" fill="#d0c9ef" font-size="15">React skills</text>
+  </g>
+<g transform="translate(525 0)">
+    <text y="52" fill="#faf9ff" font-size="37" letter-spacing="-1.4">10</text>
+    <text y="78" fill="#d0c9ef" font-size="15">Claude commands</text>
+  </g>
+<g transform="translate(735 0)">
+    <text y="52" fill="#faf9ff" font-size="37" letter-spacing="-1.4">16</text>
+    <text y="78" fill="#d0c9ef" font-size="15">AI-Sana PRs merged</text>
+  </g></g>
+<g transform="translate(0 0)">
+<rect y="98" width="840" height="70" fill="url(#graph)"/>
+<defs><g id="band"><path stroke="#d6ccff" fill="none" stroke-width=".9" d="M4.375 136.90h3.4v3.4h-3.4ZM8.75 140.41h2.24v2.24h-2.24ZM13.125 138.81h4.03v4.03h-4.03ZM17.5 133.94h1.82v1.82h-1.82ZM21.875 144.43h4.19v4.19h-4.19ZM26.25 142.51h1.93v1.93h-1.93ZM30.625 143.12h3.82v3.82h-3.82ZM35 142.89h2.52v2.52h-2.52ZM39.375 137.05h3.08v3.08h-3.08ZM43.75 147.54h3.33v3.33h-3.33ZM48.125 146.96h2.31v2.31h-2.31ZM52.5 145.71h3.98v3.98h-3.98ZM56.875 147.60h1.84v1.84h-1.84ZM61.25 141.98h4.2v4.2h-4.2ZM65.625 152.16h1.9v1.9h-1.9ZM70 153.10h3.88v3.88h-3.88ZM78.75 152.18h3.16v3.16h-3.16ZM83.125 146.06h3.25v3.25h-3.25ZM87.5 153.93h2.37v2.37h-2.37ZM91.875 154.96h3.93v3.93h-3.93ZM96.25 147.60h1.87v1.87h-1.87ZM100.625 149.31h4.2v4.2h-4.2ZM105 142.18h1.87v1.87h-1.87ZM109.375 146.64h3.93v3.93h-3.93ZM113.75 147.57h2.38v2.38h-2.38ZM118.125 137.15h3.24v3.24h-3.24ZM122.5 138.11h3.17v3.17h-3.17ZM126.875 131.71h2.44v2.44h-2.44ZM131.25 134.06h3.88v3.88h-3.88ZM135.625 136.57h1.9v1.9h-1.9ZM140 125.50h4.2v4.2h-4.2ZM144.375 127.10h1.85v1.85h-1.85ZM153.125 125.19h2.31v2.31h-2.31ZM157.5 130.06h3.32v3.32h-3.32ZM161.875 119.57h3.09v3.09h-3.09ZM166.25 121.49h2.52v2.52h-2.52ZM170.625 120.88h3.82v3.82h-3.82ZM175 121.11h1.93v1.93h-1.93ZM179.375 126.95h4.19v4.19h-4.19ZM183.75 116.46h1.83v1.83h-1.83ZM188.125 117.04h4.02v4.02h-4.02ZM192.5 118.29h2.25v2.25h-2.25ZM196.875 116.40h3.4v3.4h-3.4ZM201.25 122.02h3.01v3.01h-3.01ZM205.625 111.84h2.59v2.59h-2.59ZM210 110.90h3.76v3.76h-3.76ZM214.375 114.54h1.97v1.97h-1.97ZM218.75 111.82h4.18v4.18h-4.18ZM227.5 110.07h4.06v4.06h-4.06ZM231.875 109.04h2.19v2.19h-2.19ZM236.25 116.40h3.47v3.47h-3.47ZM240.625 114.69h2.93v2.93h-2.93ZM245 121.82h2.67v2.67h-2.67ZM249.375 117.36h3.7v3.7h-3.7ZM253.75 116.43h2.02v2.02h-2.02ZM258.125 126.85h4.16v4.16h-4.16ZM262.5 125.89h1.8v1.8h-1.8ZM266.875 132.29h4.1v4.1h-4.1ZM271.25 129.94h2.13v2.13h-2.13ZM275.625 127.43h3.54v3.54h-3.54Z"/><path stroke="#9b92e5" fill="none" stroke-width=".9" d="M4.375 134.23h2.15v2.15h-2.15ZM8.75 133.42h4.08v4.08h-4.08ZM13.125 144.23h1.81v1.81h-1.81ZM17.5 140.16h4.17v4.17h-4.17ZM21.875 141.87h2v2h-2ZM26.25 139.89h3.73v3.73h-3.73ZM30.625 137.06h2.64v2.64h-2.64ZM35 147.89h2.96v2.96h-2.96ZM39.375 144.01h3.44v3.44h-3.44ZM43.75 143.79h2.21v2.21h-2.21ZM48.125 144.15h4.05v4.05h-4.05ZM52.5 140.83h1.82v1.82h-1.82ZM56.875 152.06h4.18v4.18h-4.18ZM61.25 149.50h1.95v1.95h-1.95ZM65.625 147.49h3.79v3.79h-3.79ZM70 149.88h2.56v2.56h-2.56ZM78.75 156.06h3.36v3.36h-3.36ZM83.125 153.91h2.28v2.28h-2.28ZM87.5 148.63h4v4h-4ZM91.875 151.13h1.83v1.83h-1.83ZM96.25 145.67h4.19v4.19h-4.19ZM100.625 152.65h1.92v1.92h-1.92ZM105 150.07h3.85v3.85h-3.85ZM109.375 141.03h2.49v2.49h-2.49ZM113.75 142.99h3.12v3.12h-3.12ZM118.125 136.79h3.29v3.29h-3.29ZM122.5 141.03h2.34v2.34h-2.34ZM126.875 139.31h3.96v3.96h-3.96ZM131.25 128.42h1.86v1.86h-1.86ZM135.625 131.16h4.2v4.2h-4.2ZM140 126.67h1.88v1.88h-1.88ZM144.375 129.77h3.9v3.9h-3.9ZM153.125 119.77h3.2v3.2h-3.2ZM157.5 123.84h3.21v3.21h-3.21ZM161.875 122.13h2.41v2.41h-2.41ZM166.25 124.11h3.91v3.91h-3.91ZM170.625 126.94h1.88v1.88h-1.88ZM175 116.11h4.2v4.2h-4.2ZM179.375 119.99h1.86v1.86h-1.86ZM183.75 120.21h3.95v3.95h-3.95ZM188.125 119.85h2.34v2.34h-2.34ZM192.5 123.17h3.28v3.28h-3.28ZM196.875 111.94h3.13v3.13h-3.13ZM201.25 114.50h2.48v2.48h-2.48ZM205.625 116.51h3.85v3.85h-3.85ZM210 114.12h1.91v1.91h-1.91ZM214.375 118.00h4.19v4.19h-4.19ZM218.75 107.94h1.84v1.84h-1.84ZM227.5 115.37h2.28v2.28h-2.28ZM231.875 112.87h3.36v3.36h-3.36ZM236.25 118.33h3.05v3.05h-3.05ZM240.625 111.35h2.56v2.56h-2.56ZM245 113.93h3.79v3.79h-3.79ZM249.375 122.97h1.95v1.95h-1.95ZM253.75 121.01h4.18v4.18h-4.18ZM258.125 127.21h1.82v1.82h-1.82ZM262.5 122.97h4.04v4.04h-4.04ZM266.875 124.69h2.22v2.22h-2.22ZM271.25 135.58h3.43v3.43h-3.43ZM275.625 132.84h2.96v2.96h-2.96Z"/><path stroke="#ffb994" fill="none" stroke-width=".9" d="M0 138.50h3v3h-3ZM0 137.33h3.51v3.51h-3.51ZM74.375 149.46h2.45v2.45h-2.45ZM74.375 146.00h3.04v3.04h-3.04ZM148.75 123.59h3.98v3.98h-3.98ZM148.75 130.58h2.41v2.41h-2.41ZM223.125 117.94h1.81v1.81h-1.81ZM223.125 110.09h4v4h-4Z"/></g></defs><g class="wave"><use href="#band" x="-28"/><use href="#band" x="252"/><use href="#band" x="532"/><use href="#band" x="812"/><use href="#band" x="1092"/></g>
+</g>
+</svg>
